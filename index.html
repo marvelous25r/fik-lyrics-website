@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FIK Lyrics - Gospel Music Promotion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <header>
+        
+        <nav>
+            <div class="logo">Fik_lyrics</div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#upload">Upload Music</a></li>
+                <li><a href="#library">Music Library</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#more">More</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Promote Gospel Music Worldwide</h1>
+        <p>Upload, share and discover inspiring gospel songs.</p>
+        <a href="#upload" class="btn">Upload Song</a>
+    </section>
+
+    <section class="upload-section" id="upload">
+        <h2>Upload Music</h2>
+
+        <form id="musicForm">
+            <input
+                type="text"
+                id="songTitle"
+                placeholder="Song Title"
+                required
+            >
+
+            <input
+                type="text"
+                id="artistName"
+                placeholder="Artist Name"
+                required
+            >
+
+            <input
+                type="url"
+                id="audioLink"
+                placeholder="Audio URL (MP3 Link)"
+                required
+            >
+
+            <button type="submit">Upload Song</button>
+        </form>
+    </section>
+
+    <section class="library-section" id="library">
+        <span class="a">
+            <h2>Music Library</h2>
+
+        </span>
+        <div id="musicContainer" class="music-grid">
+            <!-- Songs Appear Here -->
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About FIK Lyrics</h2>
+        <p style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;">
+            FIK Lyrics is a platform dedicated to promoting gospel music
+            and connecting listeners with uplifting songs from talented artists.
+        </p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 FIK Lyrics. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
