@@ -49,7 +49,9 @@ function displaySongs() {
 
             <br><br>
             
-            
+            <button onclick="deleteSong(${index})">
+                Delete
+            </button>
         `;
 
         musicContainer.appendChild(card);
@@ -68,6 +70,4 @@ function deleteSong(index) {
     displaySongs();
 }
 
-/* <button onclick="deleteSong(${index})">
-                Delete
-            </button>  */
+ 
